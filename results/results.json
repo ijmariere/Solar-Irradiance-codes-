@@ -1,0 +1,58 @@
+{
+  "dataset": {
+    "n_days": 120,
+    "drift_start_day": 70,
+    "steps_per_day": 96,
+    "total_samples": 11520,
+    "ghi_daytime_mean_pre": 585.4788809595691,
+    "ghi_daytime_mean_post": 405.58295943365493
+  },
+  "training": {
+    "param_count": 1189,
+    "epochs": 60,
+    "final_train_rmse_norm": 0.02211338364206369,
+    "final_val_rmse_norm": 0.026341261881635943
+  },
+  "float32_accuracy": {
+    "rmse_pre_drift": 46.40756094608952,
+    "mae_pre_drift": 23.334535862069757,
+    "rmse_post_drift": 73.06309019839514,
+    "mae_post_drift": 53.27753344863839,
+    "degradation_pct": 57.43790173172574
+  },
+  "int8_ptq_accuracy": {
+    "rmse_pre_drift": 46.88188395423723,
+    "mae_pre_drift": 24.537859869990495,
+    "rmse_post_drift": 72.37181851458318,
+    "mae_post_drift": 52.75514975406431,
+    "overall_rmse_overhead_pct": -0.8991612543027178
+  },
+  "drift_detection_single_run": {
+    "gamma_baseline_mae": 21.128640053890496,
+    "alpha_slack": 7.395024018861673,
+    "lambda_threshold": 105.64320026945248,
+    "pre_drift_far": 0.00425531914893617,
+    "detection_delay_steps": 35,
+    "detection_delay_minutes": 525.0
+  },
+  "drift_detection_multi_trial": {
+    "n_trials": 20,
+    "tpr": 1.0,
+    "mean_far": 0.0033088235294117647,
+    "mean_detection_delay_steps": 35.3,
+    "mean_detection_delay_minutes": 529.5
+  },
+  "resource_estimate": {
+    "param_count": 1189,
+    "weight_bytes_int8": 1160,
+    "bias_bytes": 116,
+    "model_flash_bytes": 1276,
+    "activation_bytes": 1092,
+    "pht_state_bytes": 16,
+    "model_sram_bytes": 1108,
+    "total_macs_per_inference": 2960,
+    "latency_us_at_1_mac_per_cycle": 6.166666666666666,
+    "latency_us_at_2_mac_per_cycle": 3.083333333333333,
+    "latency_us_at_4_mac_per_cycle": 1.5416666666666665
+  }
+}
